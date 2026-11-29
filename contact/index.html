@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Get Specced</title>
+    <meta
+      name="description"
+      content="Discuss your technical assets with Get Specced. Contact us about construction product documentation for your manufacturing business." />
+    <link rel="canonical" href="https://getspecced.com/contact/" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/site.css" />
+    <script defer src="../assets/menu.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap mast">
+        <a href="../" class="brand">Get Specced</a>
+        <button hidden class="menu-toggle" aria-controls="primary" aria-expanded="false" type="button">
+          Menu
+        </button>
+        <nav id="primary" aria-label="Main">
+          <a href="../">Home</a>
+          <a href="../about/">About</a>
+          <a href="../services/">Services</a>
+          <a href="../contact/" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="section contact">
+        <div class="wrap contact-grid">
+          <div>
+            <h1>Let’s Discuss Your Technical Assets</h1>
+            <a href="mailto:info@getspecced.com">info@getspecced.com</a>
+          </div>
+          <form action="../send.php" method="post">
+            <p>Fields marked * are required.</p>
+            <label for="name">Name *</label
+            ><input
+              id="name"
+              name="name"
+              autocomplete="name"
+              placeholder="Full name"
+              maxlength="150"
+              required />
+            <label for="email">Email *</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@company.com"
+              maxlength="254"
+              required />
+            <label for="message">Message</label
+            ><textarea id="message" name="message" rows="6" maxlength="6000"></textarea>
+            <input type="hidden" name="action" value="gs_contact" />
+            <div hidden>
+              <label for="website">Leave blank</label
+              ><input id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+            <button class="button" type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong class="brand">Get Specced</strong>
+          <p>More opportunities. Less hassle.</p>
+        </div>
+        <div>
+          <strong>Pages</strong>
+          <nav aria-label="Footer">
+            <a href="../">Home</a>
+            <a href="../about/">About</a>
+            <a href="../services/">Services</a>
+            <a href="../contact/" aria-current="page">Contact</a>
+          </nav>
+        </div>
+        <small>(C) 2026 Get Specced</small>
+      </div>
+    </footer>
+  </body>
+</html>
