@@ -9,22 +9,22 @@
       content="Digitize and update your product data so you can be found, specced, and bought." />
     <link rel="canonical" href="https://getspecced.com/" />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./assets/site.css" />
-    <script defer src="./assets/menu.js"></script>
+    <link rel="stylesheet" href="./css/site.css" />
+    <script defer src="./js/menu.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header>
       <div class="wrap mast">
-        <a href="./" class="brand">Get Specced</a>
+        <a href="./index.html" class="brand"><img src="./assets/get-specced-logo.webp" alt="" width="45" height="40" />Get Specced</a>
         <button hidden class="menu-toggle" aria-controls="primary" aria-expanded="false" type="button">
           Menu
         </button>
         <nav id="primary" aria-label="Main">
-          <a href="./" aria-current="page">Home</a>
-          <a href="./about/">About</a>
-          <a href="./services/">Services</a>
-          <a href="./contact/">Contact</a>
+          <a href="./index.html" aria-current="page">Home</a>
+          <a href="./about.html">About</a>
+          <a href="./services.html">Services</a>
+          <a href="./contact.html">Contact</a>
         </nav>
       </div>
     </header>
@@ -34,15 +34,9 @@
           <h1>Get Your Products Specified by Architects</h1>
           <p class="tagline">More opportunities. Less hassle.</p>
           <p>Digitize and update your product data so you can be found, specced, and bought.</p>
-          <a class="button" href="./services/">View Services</a>
+          <a class="button" href="./services.html">View Services</a>
         </div>
-        <img
-          class="facade"
-          src="./assets/copper-facade.webp"
-          width="500"
-          height="484"
-          fetchpriority="high"
-          alt="" />
+        <picture class="photo"><source media="(max-width: 40rem)" srcset="./assets/home-facade-small.webp" /><img src="./assets/home-facade.webp" width="1200" height="800" fetchpriority="high" alt="Sunny green-batten façade with moulded timber around the entry and windows" /></picture>
       </section>
       <section class="section band">
         <div class="wrap">
@@ -54,6 +48,7 @@
           </ul>
         </div>
       </section>
+      <div class="wrap supporting"><picture class="photo"><source media="(max-width: 40rem)" srcset="./assets/home-restaurant-small.webp" /><img src="./assets/home-restaurant.webp" width="1200" height="675" loading="lazy" alt="Walnut columns frame a perforated copper divider beside green velvet banquettes" /></picture></div>
       <section class="section split">
         <div class="wrap">
           <h2>If the following sounds familiar:</h2>
@@ -63,10 +58,10 @@
               <li>Lack 3D/BIM/CAD content</li>
               <li>Need updated specifications</li>
               <li>Would benefit from professional technical asset organization</li>
-              <li>Require updated submittal packages for architects, owners, and contractors</li>
+              <li><img class="asset-icon" src="./assets/submittal-package.svg" alt="" width="32" height="32" /> Require updated submittal packages for architects, owners, and contractors</li>
               <li>Sales teams provide inconsistent information, and/or response times are slow</li>
             </ul>
-            <a class="button" href="./contact/">Connect with Us</a>
+            <a class="button" href="./contact.html">Connect with Us</a>
           </div>
         </div>
       </section>
